@@ -2,8 +2,8 @@ apiVersion: v2
 name: morgenruf
 description: Self-hosted Slack app for async standups, coffee chats, kudos and insights
 type: application
-version: 0.16.8
-appVersion: "1.9.41"
+version: 0.16.9
+appVersion: "1.9.42"
 keywords:
   - slack
   - standup
