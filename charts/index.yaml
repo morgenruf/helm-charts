@@ -2,8 +2,32 @@ apiVersion: v1
 entries:
   morgenruf:
   - apiVersion: v2
+    appVersion: 1.9.45
+    created: "2026-12-22T10:15:58.253788567Z"
+    description: Self-hosted Slack app for async standups, coffee chats, kudos and
+      insights
+    digest: 0ed311fa0185e6e1f9dfa4f4174bf4a232152745cd8f47754740475dd648dcc8
+    home: https://morgenruf.dev
+    keywords:
+    - slack
+    - standup
+    - coffee-chats
+    - recognition
+    - bot
+    maintainers:
+    - email: hello@morgenruf.dev
+      name: morgenruf
+      url: https://morgenruf.dev
+    name: morgenruf
+    sources:
+    - https://github.com/morgenruf/morgenruf
+    type: application
+    urls:
+    - https://charts.morgenruf.dev/charts/morgenruf-0.16.12.tgz
+    version: 0.16.12
+  - apiVersion: v2
     appVersion: 1.9.44
-    created: "2026-12-16T21:43:52.098076765Z"
+    created: "2026-12-22T10:15:58.251699865Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 79ace1a39b2afbd31014411901b52c0c5396b874f0f4ccb82390c1f50837ba33
@@ -27,7 +51,7 @@ entries:
     version: 0.16.11
   - apiVersion: v2
     appVersion: 1.9.43
-    created: "2026-12-16T21:43:52.097222222Z"
+    created: "2026-12-22T10:15:58.250843858Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 6e136fa02453e6fa90e1d4387d05a4c95696763264ec3240e6062f39b328bd5d
@@ -51,7 +75,7 @@ entries:
     version: 0.16.10
   - apiVersion: v2
     appVersion: 1.9.42
-    created: "2026-12-16T21:43:52.110747876Z"
+    created: "2026-12-22T10:15:58.262254334Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 84866e88f1c1225bb02da38fd1be3cde82c40b658b88eb8ddc52c06c564d1b4b
@@ -75,7 +99,7 @@ entries:
     version: 0.16.9
   - apiVersion: v2
     appVersion: 1.9.41
-    created: "2026-12-16T21:43:52.109101919Z"
+    created: "2026-12-22T10:15:58.26010565Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 98ac47dff804bccbdfbf0d0527ab5ac16dfb8238b0640c125c48b73ca8d63d0c
@@ -99,7 +123,7 @@ entries:
     version: 0.16.8
   - apiVersion: v2
     appVersion: 1.9.40
-    created: "2026-12-16T21:43:52.107399335Z"
+    created: "2026-12-22T10:15:58.259235287Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: e3c400114fc571d359e41821e3fae99154b60d5328e7e7a6543e25e6e1469cef
@@ -123,7 +147,7 @@ entries:
     version: 0.16.7
   - apiVersion: v2
     appVersion: 1.9.39
-    created: "2026-12-16T21:43:52.105672736Z"
+    created: "2026-12-22T10:15:58.258321984Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: fd83324696e8434eb09c908262b1e1681871ec39ed4ee44970e8800da3384154
@@ -147,7 +171,7 @@ entries:
     version: 0.16.6
   - apiVersion: v2
     appVersion: 1.9.38
-    created: "2026-12-16T21:43:52.103999147Z"
+    created: "2026-12-22T10:15:58.257404682Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 94d5f75c99d785b5acbf38311025204feb23773918c02c185f8db0ed67c76de8
@@ -171,7 +195,7 @@ entries:
     version: 0.16.5
   - apiVersion: v2
     appVersion: 1.9.37
-    created: "2026-12-16T21:43:52.102243845Z"
+    created: "2026-12-22T10:15:58.256514241Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 0c40f793a43636bd0946991774d53bae752614197100380459efd2b83100fee4
@@ -195,7 +219,7 @@ entries:
     version: 0.16.4
   - apiVersion: v2
     appVersion: 1.9.37
-    created: "2026-12-16T21:43:52.099849099Z"
+    created: "2026-12-22T10:15:58.255590819Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: cead667bc900d0f792f942976cdfc3949d7db0d3f7d9113f68f579da65ae60e1
@@ -219,7 +243,7 @@ entries:
     version: 0.16.3
   - apiVersion: v2
     appVersion: 1.9.37
-    created: "2026-12-16T21:43:52.098930296Z"
+    created: "2026-12-22T10:15:58.254718642Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 3233d278b24e350190a624e1927a9b6fa22f88f3b14337ae66902655b527be9c
@@ -243,7 +267,7 @@ entries:
     version: 0.16.2
   - apiVersion: v2
     appVersion: 1.9.36
-    created: "2026-12-16T21:43:52.096332914Z"
+    created: "2026-12-22T10:15:58.249980978Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 19c07ac862392c2e69e984d7d6d40859dbbafb26553de13a04da6f2fdd95236d
@@ -267,7 +291,7 @@ entries:
     version: 0.16.1
   - apiVersion: v2
     appVersion: 1.9.35
-    created: "2026-12-16T21:43:52.095466159Z"
+    created: "2026-12-22T10:15:58.249095918Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 2d96ba04eeaaf1cb2b2e1ca7cbd0f76b6dfc8f1e5d446996a1400b0f061bba23
@@ -291,7 +315,7 @@ entries:
     version: 0.16.0
   - apiVersion: v2
     appVersion: 1.9.35
-    created: "2026-12-16T21:43:52.094589685Z"
+    created: "2026-12-22T10:15:58.248205516Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 9af3fbada97264e8272e14988df03bddd52d38ced5f3972467c7a6bb5be41cac
@@ -315,7 +339,7 @@ entries:
     version: 0.15.0
   - apiVersion: v2
     appVersion: 1.9.34
-    created: "2026-12-16T21:43:52.089431631Z"
+    created: "2026-12-22T10:15:58.244340481Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: c7eceaddcdc02a1bc72cbb1b6e507abdd194cb9e1433c5f8ab4c055a18c0f9c9
@@ -339,7 +363,7 @@ entries:
     version: 0.14.28
   - apiVersion: v2
     appVersion: 1.9.32
-    created: "2026-12-16T21:43:52.088618004Z"
+    created: "2026-12-22T10:15:58.242991954Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 2859f305b5c3215c54c92524f2af8579ae664b81f6e4a3e2677b662032702192
@@ -363,7 +387,7 @@ entries:
     version: 0.14.26
   - apiVersion: v2
     appVersion: 1.9.29
-    created: "2026-12-16T21:43:52.087823754Z"
+    created: "2026-12-22T10:15:58.24212659Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 31a7a30ef2273b11c5619daa433ca6d47ede6677f3b2c987d70cbec48672b34a
@@ -387,7 +411,7 @@ entries:
     version: 0.14.23
   - apiVersion: v2
     appVersion: 1.9.27
-    created: "2026-12-16T21:43:52.086980582Z"
+    created: "2026-12-22T10:15:58.241228986Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 88a41b519633867e36d2e72a740c182e30d6ff381acf7fd7121e1603d910bf77
@@ -411,7 +435,7 @@ entries:
     version: 0.14.21
   - apiVersion: v2
     appVersion: 1.9.26
-    created: "2026-12-16T21:43:52.086121661Z"
+    created: "2026-12-22T10:15:58.240286599Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: d1be12092d6155abd1230a491182a5a681c2133ab8caa60b203a30b70d21e381
@@ -435,7 +459,7 @@ entries:
     version: 0.14.20
   - apiVersion: v2
     appVersion: 1.9.25
-    created: "2026-12-16T21:43:52.084466796Z"
+    created: "2026-12-22T10:15:58.238522378Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 9adbddf9dba5a50881816384072ed7dc90266b0748ebf2846791c2d5ec2568f5
@@ -459,7 +483,7 @@ entries:
     version: 0.14.19
   - apiVersion: v2
     appVersion: 1.9.23
-    created: "2026-12-16T21:43:52.083287989Z"
+    created: "2026-12-22T10:15:58.237575562Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: e14d2eb756de6891bf9d2ba3f6e47a43a15fe842cba2e73d7ac3918d1c4f7b23
@@ -483,7 +507,7 @@ entries:
     version: 0.14.17
   - apiVersion: v2
     appVersion: 1.9.22
-    created: "2026-12-16T21:43:52.081386495Z"
+    created: "2026-12-22T10:15:58.236665836Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 2347ffc9b8cbf4c751a3faeaf45f04191d666123ef0ff6b1068666ec8a792449
@@ -507,7 +531,7 @@ entries:
     version: 0.14.16
   - apiVersion: v2
     appVersion: 1.9.21
-    created: "2026-12-16T21:43:52.080565545Z"
+    created: "2026-12-22T10:15:58.234416165Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: eafb3f9b7bf842b3c215588a00e2d91319adeccad750b93d7bf2dd7d9c80c9bc
@@ -531,7 +555,7 @@ entries:
     version: 0.14.15
   - apiVersion: v2
     appVersion: 1.9.20
-    created: "2026-12-16T21:43:52.079697487Z"
+    created: "2026-12-22T10:15:58.233423395Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: dacbb8745757545341287a7131ff5fc4033b4d754226e77ae6846e82cb9ae8b4
@@ -555,7 +579,7 @@ entries:
     version: 0.14.14
   - apiVersion: v2
     appVersion: 1.9.14
-    created: "2026-12-16T21:43:52.093699125Z"
+    created: "2026-12-22T10:15:58.247346294Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 3e110cd00d94a623fc7c70a319fc2cf3b6e9998e7ada28de3cc992bf1ccdf006
@@ -579,7 +603,7 @@ entries:
     version: 0.14.8
   - apiVersion: v2
     appVersion: 1.9.13
-    created: "2026-12-16T21:43:52.092419119Z"
+    created: "2026-12-22T10:15:58.246540219Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 5fa0036d1277edb6ae5e609e6ffe48e0cc39233350aaf232c16a74b74414bb0c
@@ -603,7 +627,7 @@ entries:
     version: 0.14.7
   - apiVersion: v2
     appVersion: 1.9.11
-    created: "2026-12-16T21:43:52.090469435Z"
+    created: "2026-12-22T10:15:58.245698228Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 896fb465c8ff0e0607d8a81178d5efc3b396d4f97109c3e60d233ebe9deeb556
@@ -627,7 +651,7 @@ entries:
     version: 0.14.5
   - apiVersion: v2
     appVersion: 1.9.8
-    created: "2026-12-16T21:43:52.085251639Z"
+    created: "2026-12-22T10:15:58.239410615Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 2ce4ab0dae2876ca029a9c38f0567a35527f296b37137ad5736f9e6a90f4deb7
@@ -651,7 +675,7 @@ entries:
     version: 0.14.2
   - apiVersion: v2
     appVersion: 1.9.6
-    created: "2026-12-16T21:43:52.078870826Z"
+    created: "2026-12-22T10:15:58.232563931Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: a05bd8406d9c87f6dd974cd0292477897e45458a80a8519c3b1101b8afb8c7b2
@@ -675,7 +699,7 @@ entries:
     version: 0.14.0
   - apiVersion: v2
     appVersion: 1.9.4
-    created: "2026-12-16T21:43:52.078117271Z"
+    created: "2026-12-22T10:15:58.231730926Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: c18c1156adbd2036bd939597a79fbaa75bd9a5e8fa3fef4196040cf488e40e10
@@ -699,7 +723,7 @@ entries:
     version: 0.13.4
   - apiVersion: v2
     appVersion: 1.9.1
-    created: "2026-12-16T21:43:52.07739218Z"
+    created: "2026-12-22T10:15:58.23102609Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: b70985080c512a8bce0151741a28cfe58ec45e6d47784b8c3636681f1a17199b
@@ -723,7 +747,7 @@ entries:
     version: 0.13.1
   - apiVersion: v2
     appVersion: 1.8.16
-    created: "2026-12-16T21:43:52.076689059Z"
+    created: "2026-12-22T10:15:58.230261713Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: f2f624c3523b3e842485897b56f98d951aabbb06f82062d6f9593a3573c6b478
@@ -747,7 +771,7 @@ entries:
     version: 0.12.9
   - apiVersion: v2
     appVersion: 1.8.15
-    created: "2026-12-16T21:43:52.075914555Z"
+    created: "2026-12-22T10:15:58.229513515Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 95bf997b3f1eca19d73c2ed2af322d734db7f2e95c74ebc5ca3e90e9daf5074f
@@ -771,7 +795,7 @@ entries:
     version: 0.12.8
   - apiVersion: v2
     appVersion: 1.8.14
-    created: "2026-12-16T21:43:52.074965105Z"
+    created: "2026-12-22T10:15:58.228716789Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: c2203b1354e6fa14298e83f8eb5590cbdcd0b1f31de05920e6eeab29b11c49b3
@@ -795,7 +819,7 @@ entries:
     version: 0.12.7
   - apiVersion: v2
     appVersion: 1.8.13
-    created: "2026-12-16T21:43:52.073205035Z"
+    created: "2026-12-22T10:15:58.227606208Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 08d46a6e1cf29c01cbe0fcc76c3e27297f6115b19fffb40915e4544bf51c850f
@@ -819,7 +843,7 @@ entries:
     version: 0.12.6
   - apiVersion: v2
     appVersion: 1.8.12
-    created: "2026-12-16T21:43:52.072439848Z"
+    created: "2026-12-22T10:15:58.225922987Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 812190d3fc7e11fdc15e8f65251f5d0182b79948e9441be8195387d9d6869cb3
@@ -843,7 +867,7 @@ entries:
     version: 0.12.5
   - apiVersion: v2
     appVersion: 1.8.11
-    created: "2026-12-16T21:43:52.07170592Z"
+    created: "2026-12-22T10:15:58.225201289Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 5d06dfa434427d94ab2e4e81751fbaadd3e6fe4504a3808409076cd51b4201bc
@@ -867,7 +891,7 @@ entries:
     version: 0.12.4
   - apiVersion: v2
     appVersion: 1.8.10
-    created: "2026-12-16T21:43:52.071021915Z"
+    created: "2026-12-22T10:15:58.224454695Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 12f57dcf0c078a5ced4c72077929ff032704c670d2de8e5c33894eb5462fbb57
@@ -891,7 +915,7 @@ entries:
     version: 0.12.3
   - apiVersion: v2
     appVersion: 1.8.9
-    created: "2026-12-16T21:43:52.070263963Z"
+    created: "2026-12-22T10:15:58.223712088Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 64493a9f2d6890580ab0b912724a68b35fe62e2b717914194d1b58380cec4f8e
@@ -915,7 +939,7 @@ entries:
     version: 0.12.2
   - apiVersion: v2
     appVersion: 1.8.8
-    created: "2026-12-16T21:43:52.069486924Z"
+    created: "2026-12-22T10:15:58.223019013Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: f90b348270ed883396a4677a6975596e475e612987a8995b5280f4cdcccaa6f1
@@ -939,7 +963,7 @@ entries:
     version: 0.12.1
   - apiVersion: v2
     appVersion: 1.8.7
-    created: "2026-12-16T21:43:52.068744741Z"
+    created: "2026-12-22T10:15:58.222266177Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: b0ec4677059d8a127e7c4b7832d68de1e572db21b998cede8d4da85f1beeb748
@@ -963,7 +987,7 @@ entries:
     version: 0.12.0
   - apiVersion: v2
     appVersion: 1.8.6
-    created: "2026-12-16T21:43:52.068002137Z"
+    created: "2026-12-22T10:15:58.221520625Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 636d7763e38a72d6b63e2fc30daa97009f36173d6d306aa3c1c81c7ab3db82ef
@@ -987,7 +1011,7 @@ entries:
     version: 0.11.6
   - apiVersion: v2
     appVersion: 1.7.5
-    created: "2026-12-16T21:43:52.067240697Z"
+    created: "2026-12-22T10:15:58.220771276Z"
     description: Self-hosted Slack app for async standups, coffee chats, kudos and
       insights
     digest: 811344aadb5a47ccfecb5b10713806f3b8c1199bda5d42a12ef26119a9c577c5
@@ -1011,7 +1035,7 @@ entries:
     version: 0.10.6
   - apiVersion: v2
     appVersion: 1.7.5
-    created: "2026-12-16T21:43:52.066577832Z"
+    created: "2026-12-22T10:15:58.220134074Z"
     description: Self-hosted Slack standup bot with PostgreSQL
     digest: 0e8b012b0739f712c802d7401f493cb4c2aae1b41300d7637ee66b0c157cb31f
     home: https://morgenruf.dev
@@ -1032,7 +1056,7 @@ entries:
     version: 0.10.5
   - apiVersion: v2
     appVersion: 1.6.0
-    created: "2026-12-16T21:43:52.151414348Z"
+    created: "2026-12-22T10:15:58.298683441Z"
     description: Self-hosted Slack standup bot with PostgreSQL
     digest: 1cc716e001f85ffdf6623c95eb7db38bf35e80503bbf47ed36bcd467e655fbc5
     home: https://morgenruf.dev
@@ -1053,7 +1077,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: 1.6.0
-    created: "2026-12-16T21:43:52.150433861Z"
+    created: "2026-12-22T10:15:58.298083179Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1079,7 +1103,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 1.5.0
-    created: "2026-12-16T21:43:52.145157034Z"
+    created: "2026-12-22T10:15:58.291620057Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1105,7 +1129,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-16T21:43:52.138171464Z"
+    created: "2026-12-22T10:15:58.286388658Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1131,7 +1155,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 1.1.2
-    created: "2026-12-16T21:43:52.131440655Z"
+    created: "2026-12-22T10:15:58.279441398Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1157,7 +1181,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-16T21:43:52.124857426Z"
+    created: "2026-12-22T10:15:58.272866128Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1183,7 +1207,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-16T21:43:52.11926376Z"
+    created: "2026-12-22T10:15:58.266999031Z"
     dependencies:
     - condition: postgresql.enabled
       name: postgresql
@@ -1207,4 +1231,4 @@ entries:
     urls:
     - https://charts.morgenruf.dev/charts/morgenruf-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-16T21:43:52.065633677Z"
+generated: "2026-12-22T10:15:58.21927426Z"
